@@ -1,2 +1,2 @@
-# snake-game
-A game where you feed a snake made with python using libraries liek pygame and random
+# maze-game
+A game where you try to escape a maze under as low a time you can
